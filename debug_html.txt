@@ -1,0 +1,732 @@
+<html lang="en"><head>
+    <link rel="stylesheet" type="text/css" href="/css/style.css?v=22">
+    <link rel="stylesheet" type="text/css" href="/css/fontello.css?v=4">
+    <link rel="stylesheet" type="text/css" href="/css/themes/nitter.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ff6c60">
+    <link rel="search" type="application/opensearchdescription+xml" title="nitter" href="https://nitter.net/opensearch">
+    <link rel="alternate" href="https://x.com/search?f=live&amp;q=include%3Anativeretweets+python&amp;src=typed_query" title="View on X">
+    <title>Search (python) | nitter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1F1F1F">
+    <meta property="og:type" content="object">
+    <meta property="og:title" content="Search (python)">
+    <meta property="og:description" content="">
+    <meta property="og:site_name" content="Nitter">
+    <meta property="og:locale" content="en_US">
+    <link rel="preload" type="font/woff2" as="font" href="/fonts/fontello.woff2?61663884" crossorigin="anonymous">
+  </head>
+  <body>
+    <nav><div class="inner-nav">
+        <div class="nav-item"><a class="site-name" href="/">nitter</a></div>
+        <a href="/"><img class="site-logo" src="/logo.png" alt="Logo"></a>
+        <div class="nav-item right">
+          <div class="icon-container"><a class="icon-search" title="Search" href="/search"></a></div>
+          <div class="icon-container"><a class="icon-bird" title="Open in X" href="https://x.com/search?f=live&amp;q=include%3Anativeretweets+python&amp;src=typed_query"></a></div>
+          <a href="https://liberapay.com/zedeus"><svg class="lp" viewBox="0 0 40.6 52.3">
+  <g transform="matrix(0.83,0,0,0.83,-158,-261)">
+    <path d="m202.5,366c-3.1 0-5.5-0.4-7.3-1.2-1.8-0.8-3-1.9-3.8-3.3-0.8-1.4-1.1-3-1.1-4.8 0-1.8 0.3-3.7 0.8-5.8l8.3-34.8 10.2-1.6-9.1 37.8c-0.2 0.8-0.3 1.5-0.3 2.2 0 0.7 0.1 1.2 0.4 1.7 0.3 0.5 0.7 0.9 1.3 1.2 0.6 0.3 1.5 0.5 2.7 0.6l-2 8.1"></path>
+    <path d="m239.2 344.3c0 3.2-0.5 6.1-1.6 8.8-1 2.6-2.5 4.9-4.4 6.9-1.9 1.9-4.1 3.4-6.7 4.5-2.6 1.1-5.4 1.6-8.5 1.6-1.5 0-3-0.1-4.5-0.4l-3 11.9h-9.7l10.9-45.4c1.7-0.5 3.7-1 6-1.4 2.3-0.4 4.7-0.6 7.3-0.6 2.4 0 4.6 0.4 6.3 1.1 1.8 0.7 3.2 1.8 4.4 3 1.1 1.3 2 2.8 2.5 4.5 0.5 1.7 0.8 3.6 0.8 5.5m-23.8 13.4c0.7 0.2 1.7 0.3 2.8 0.3 1.7 0 3.3-0.3 4.7-1 1.4-0.6 2.6-1.5 3.6-2.7 1-1.1 1.7-2.5 2.3-4.1 0.5-1.6 0.8-3.4 0.8-5.3 0-1.9-0.4-3.5-1.2-4.8-0.8-1.3-2.3-2-4.3-2-1.4 0-2.7 0.1-3.9 0.4l-4.6 19.1"></path>
+  </g>
+</svg>
+</a>
+          <div class="icon-container"><a class="icon-info" title="About" href="/about"></a></div>
+          <div class="icon-container"><a class="icon-cog" title="Preferences" href="/settings?referer=%2Fsearch%3Fq%3Dpython%26f%3Dtweets"></a></div>
+        </div>
+      </div></nav>
+    <div class="container"><div class="timeline-container">
+        <div class="timeline-header"><form class="search-field" method="get" action="/search" autocomplete="off">
+            <input name="f" value="tweets" style="display: none; ">
+            <div class="pref-group pref-input pref-inline"><input name="q" type="text" placeholder="Enter search..." value="python"></div>
+            <button type="submit"><div class="icon-container"><span class="icon-search" title=""></span></div></button>
+            <input id="search-panel-toggle" type="checkbox">
+            <label for="search-panel-toggle"><div class="icon-container"><span class="icon-down" title=""></span></div></label>
+            <div class="search-panel">
+              <span class="search-title">Filter</span>
+              <div class="search-toggles">
+                <label class="pref-group checkbox-container">Retweets<input name="f-nativeretweets" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Media<input name="f-media" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Videos<input name="f-videos" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">News<input name="f-news" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Native videos<input name="f-native_video" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Replies<input name="f-replies" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Links<input name="f-links" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Images<input name="f-images" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Quotes<input name="f-quote" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Spaces<input name="f-spaces" type="checkbox"><span class="checkbox"></span></label>
+              </div>
+              <span class="search-title">Exclude</span>
+              <div class="search-toggles">
+                <label class="pref-group checkbox-container">Retweets<input name="e-nativeretweets" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Media<input name="e-media" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Videos<input name="e-videos" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">News<input name="e-news" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Native videos<input name="e-native_video" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Replies<input name="e-replies" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Links<input name="e-links" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Images<input name="e-images" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Quotes<input name="e-quote" type="checkbox"><span class="checkbox"></span></label>
+                <label class="pref-group checkbox-container">Spaces<input name="e-spaces" type="checkbox"><span class="checkbox"></span></label>
+              </div>
+              <div class="search-row">
+                <div>
+                  <span class="search-title">Time range</span>
+                  <div class="date-range">
+                    <span class="date-input">
+                      <input name="since" type="date" value="">
+                      <div class="icon-container"><span class="icon-calendar" title=""></span></div>
+                    </span>
+                    <span class="search-title">-</span>
+                    <span class="date-input">
+                      <input name="until" type="date" value="">
+                      <div class="icon-container"><span class="icon-calendar" title=""></span></div>
+                    </span>
+                  </div>
+                </div>
+                <div>
+                  <span class="search-title">Minimum likes</span>
+                  <div class="pref-group pref-input "><input name="min_faves" type="number" placeholder="Number..." value="" min="0" step="1"></div>
+                </div>
+              </div>
+            </div>
+          </form></div>
+        <ul class="tab">
+          <li class="tab-item active"><a href="?f=tweets&amp;q=python">Tweets</a></li>
+          <li class="tab-item"><a href="?f=users&amp;q=python">Users</a></li>
+        </ul>
+        <div class="timeline">
+          <div class="timeline-item " data-username="clare_liguori">
+            <a class="tweet-link" href="/clare_liguori/status/1996308481914384521#m"></a>
+            <div class="tweet-body">
+              <div>
+                <div class="retweet-header"><span><div class="icon-container"><span class="icon-retweet" title=""></span> Maish Saidel-Keesing retweeted</div></span></div>
+                <div class="tweet-header">
+                  <a class="tweet-avatar" href="/clare_liguori"><img class="avatar round" src="/pic/profile_images%2F940330560056057856%2FJTqRDDF__bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/clare_liguori" title="Clare Liguori">Clare Liguori</a>
+                      <a class="username" href="/clare_liguori" title="@clare_liguori">@clare_liguori</a>
+                    </div>
+                    <span class="tweet-date"><a href="/clare_liguori/status/1996308481914384521#m" title="Dec 3, 2025 · 8:00 PM UTC">31m</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="tweet-content media-body" dir="auto">Launch #2 I'm excited about today: STRANDS TYPESCRIPT SDK
+
+These days, coding agents generate most of my code, even AI agent code. Typescript outperforms Python for agentic coding: early compiler errors speed up iteration. Bring on the Typescript agents!
+
+<a href="https://github.com/strands-agents/sdk-typescript">github.com/strands-agents/sd…</a></div>
+              <div class="card large"><a class="card-container" href="https://github.com/strands-agents/sdk-typescript">
+                  <div class="card-image-container"><div class="card-image"><img src="/pic/card_img%2F1996263176984543233%2FBekNJvQI%3Fformat%3Djpg%26name%3D800x419" alt="" loading="lazy"></div></div>
+                  <div class="card-content-container"><div class="card-content">
+                      <h2 class="card-title">GitHub - strands-agents/sdk-typescript: A model-driven approach to building AI agents in just a few...</h2>
+                      <p class="card-description">A model-driven approach to building AI agents in just a few lines of code. - GitHub - strands-agents/sdk-typescript: A model-driven approach to building AI agents in just a few lines of code.</p>
+                      <span class="card-destination">github.com</span>
+                    </div></div>
+                </a></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 1</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span> 2</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span> 1</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 337</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="EddySardou">
+            <a class="tweet-link" href="/EddySardou/status/1995831100065611999#m"></a>
+            <div class="tweet-body">
+              <div>
+                <div class="retweet-header"><span><div class="icon-container"><span class="icon-retweet" title=""></span> FDAM1905bis retweeted</div></span></div>
+                <div class="tweet-header">
+                  <a class="tweet-avatar" href="/EddySardou"><img class="avatar round" src="/pic/profile_images%2F1922640385282650113%2FW7eNkf-C_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/EddySardou" title="Eddy Mitchel Sardou (parodie)">Eddy Mitchel Sardou (parodie)<div class="verified-icon blue">
+                          <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                          <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                        </div></a>
+                      <a class="username" href="/EddySardou" title="@EddySardou">@EddySardou</a>
+                    </div>
+                    <span class="tweet-date"><a href="/EddySardou/status/1995831100065611999#m" title="Dec 2, 2025 · 12:23 PM UTC">Dec 2</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="tweet-content media-body" dir="auto">Les Monty Python avaient tout vu avant tout le monde en 1979 dans The Life of Brian. Ils subiraient le même traitement que JK Rowling aujourd’hui, mais quels génies comiques !</div>
+              <div class="attachments card"><div class="gallery-video"><div class="attachment video-container">
+                    <img src="/pic/amplify_video_thumb%2F1995831065806520320%2Fimg%2FxyV2HePrGxNERS5T.jpg%3Fname%3Dsmall%26format%3Dwebp" loading="lazy">
+                    <div class="video-overlay"><form method="post" action="/enablehls">
+                        <input name="referer" value="/search?q=python&amp;f=tweets" style="display: none; ">
+                        <button type="submit">Enable hls playback</button>
+                      </form></div>
+                  </div></div></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 33</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span> 259</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span> 951</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 28,824</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="EddieVolkman">
+            <a class="tweet-link" href="/EddieVolkman/status/1996316299866059144#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/EddieVolkman"><img class="avatar round" src="/pic/profile_images%2F1968120965067329537%2FSEVaUoDz_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/EddieVolkman" title="Eddie Volkman">Eddie Volkman</a>
+                      <a class="username" href="/EddieVolkman" title="@EddieVolkman">@EddieVolkman</a>
+                    </div>
+                    <span class="tweet-date"><a href="/EddieVolkman/status/1996316299866059144#m" title="Dec 3, 2025 · 8:31 PM UTC">8s</a></span>
+                  </div>
+                </div></div>
+              <div class="tweet-content media-body" dir="auto">This is my longtime friend. He’s like modern American Monty Python. Dump your politics and listen to the brilliant satire!</div>
+              <div class="quote quote-big">
+                <a class="quote-link" href="/josh_seiter/status/1996307483648749828#m"></a>
+                <div class="tweet-name-row">
+                  <div class="fullname-and-username">
+                    <img class="avatar round mini" src="/pic/profile_images%2F1915839221375315968%2FiIInILr5_mini.jpg" alt="" loading="lazy">
+                    <a class="fullname" href="/josh_seiter" title="Josh Seiter">Josh Seiter</a>
+                    <a class="username" href="/josh_seiter" title="@josh_seiter">@josh_seiter</a>
+                  </div>
+                  <span class="tweet-date"><a href="/josh_seiter/status/1996307483648749828#m" title="Dec 3, 2025 · 7:56 PM UTC">35m</a></span>
+                </div>
+                <div class="quote-text" dir="auto">Chicago Public Library says trans people are “strange pretenders”</div>
+                <div class="quote-media-container"><div class="attachments card"><div class="gallery-video"><div class="attachment video-container">
+                        <img src="/pic/amplify_video_thumb%2F1996307266450952192%2Fimg%2FIHeQARfFDfCU3m4o.jpg%3Fname%3Dsmall%26format%3Dwebp" loading="lazy">
+                        <div class="video-overlay"><form method="post" action="/enablehls">
+                            <input name="referer" value="/search?q=python&amp;f=tweets" style="display: none; ">
+                            <button type="submit">Enable hls playback</button>
+                          </form></div>
+                      </div></div></div></div>
+              </div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span></div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="ogidaniel1">
+            <a class="tweet-link" href="/ogidaniel1/status/1996316159969296531#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/ogidaniel1"><img class="avatar round" src="/pic/profile_images%2F1556356430252449792%2F5gNhz5Vy_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/ogidaniel1" title="Daniel OGIDAN">Daniel OGIDAN</a>
+                      <a class="username" href="/ogidaniel1" title="@ogidaniel1">@ogidaniel1</a>
+                    </div>
+                    <span class="tweet-date"><a href="/ogidaniel1/status/1996316159969296531#m" title="Dec 3, 2025 · 8:30 PM UTC">42s</a></span>
+                  </div>
+                </div></div>
+              <div class="replying-to">Replying to <a href="/arojinle1">@arojinle1</a></div>
+              <div class="tweet-content media-body" dir="auto">Your pet(python) should have been wrap around your neck to complete the edit. Kudos Sir. <a href="/arojinle1" title="Arojinle">@arojinle1</a></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span></div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="Arindam_1729">
+            <a class="tweet-link" href="/Arindam_1729/status/1996224425650462926#m"></a>
+            <div class="tweet-body">
+              <div>
+                <div class="retweet-header"><span><div class="icon-container"><span class="icon-retweet" title=""></span> Arindam Majumder 𝕏 retweeted</div></span></div>
+                <div class="tweet-header">
+                  <a class="tweet-avatar" href="/Arindam_1729"><img class="avatar round" src="/pic/profile_images%2F1620795664589266944%2FXBEbRjPN_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/Arindam_1729" title="Arindam Majumder 𝕏">Arindam Majumder 𝕏<div class="verified-icon blue">
+                          <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                          <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                        </div></a>
+                      <a class="username" href="/Arindam_1729" title="@Arindam_1729">@Arindam_1729</a>
+                    </div>
+                    <span class="tweet-date"><a href="/Arindam_1729/status/1996224425650462926#m" title="Dec 3, 2025 · 2:26 PM UTC">6h</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="tweet-content media-body" dir="auto">🚨 JSON is officially too expensive for your LLMs.
+
+I just tried Toonify, and holy wow… this might be the next quietly huge thing in AI tooling.
+
+TOON is basically:
+“What if JSON, YAML, and CSV had a smart kid designed only for LLMs?”
+
+And Toonify (the Python library by <a href="/scrapegraphai" title="ScrapeGraphAI">@scrapegraphai</a> ) makes it insanely easy to use.
+
+Here’s why everyone’s freaking out:
+
+- 64% smaller than JSON on average
+- Cleaner than YAML
+- More structured than CSV
+- Perfect for LLMs that choke on huge JSON payloads
+- Auto-detects uniform arrays and compresses them like magic
+- Still fully lossless and reversible (!!)
+
+The wild part?
+It makes long-context agents way cheaper… just by changing your data format.
+
+If you're building RAG, agents, crawlers, evaluators, MCP tools, try TOON once and you’ll never send raw JSON into an LLM again.
+
+Toonify gives you:
+
+- Compact TOON output
+- Key folding
+- Multiple delimiters
+- Full type safety
+- Round-trip encode/decode
+
+This one’s going to sneak up on everyone.
+Massive unlock for anyone pushing structured data into models.
+
+Give it a spin. Your token bill will thank you.</div>
+              <div class="attachments"><div class="gallery-row" style=""><div class="attachment image"><a class="still-image" href="/pic/orig/media%2FG7QDiIFaYAEuaDN.jpg" target="_blank"><img src="/pic/media%2FG7QDiIFaYAEuaDN.jpg%3Fname%3Dsmall%26format%3Dwebp" alt="" loading="lazy"></a></div></div></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 2</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span> 1</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span> 2</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 390</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="joon_lovebot">
+            <a class="tweet-link" href="/joon_lovebot/status/1996107164143042745#m"></a>
+            <div class="tweet-body">
+              <div>
+                <div class="retweet-header"><span><div class="icon-container"><span class="icon-retweet" title=""></span> bbyu⁷ 🐨 saw enha!! 🇹🇷 retweeted</div></span></div>
+                <div class="tweet-header">
+                  <a class="tweet-avatar" href="/joon_lovebot"><img class="avatar round" src="/pic/profile_images%2F1978836580916776963%2FJzxGyixi_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/joon_lovebot" title="yuki⁷">yuki⁷</a>
+                      <a class="username" href="/joon_lovebot" title="@joon_lovebot">@joon_lovebot</a>
+                    </div>
+                    <span class="tweet-date"><a href="/joon_lovebot/status/1996107164143042745#m" title="Dec 3, 2025 · 6:40 AM UTC">13h</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="tweet-content media-body" dir="auto">of course seokjin is comfortable handling a python</div>
+              <div class="quote quote-big">
+                <a class="quote-link" href="/thvchapters/status/1996025994042646930#m"></a>
+                <div class="tweet-name-row">
+                  <div class="fullname-and-username">
+                    <img class="avatar round mini" src="/pic/profile_images%2F1973015101922852864%2FABm8Y3-o_mini.jpg" alt="" loading="lazy">
+                    <a class="fullname" href="/thvchapters" title="sophie">sophie<div class="verified-icon blue">
+                        <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                        <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                      </div></a>
+                    <a class="username" href="/thvchapters" title="@thvchapters">@thvchapters</a>
+                  </div>
+                  <span class="tweet-date"><a href="/thvchapters/status/1996025994042646930#m" title="Dec 3, 2025 · 1:17 AM UTC">19h</a></span>
+                </div>
+                <div class="replying-to">Replying to <a href="/thvchapters">@thvchapters</a></div>
+                <div class="quote-text" dir="auto">not jin serving face with the snake on top of him HELP</div>
+                <div class="quote-media-container"><div class="attachments"><div class="gallery-row" style=""><div class="attachment image"><a class="still-image" href="/pic/orig/media%2FG7NPDz7W8AA-KAg.jpg" target="_blank"><img src="/pic/media%2FG7NPDz7W8AA-KAg.jpg%3Fname%3Dsmall%26format%3Dwebp" alt="" loading="lazy"></a></div></div></div></div>
+              </div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 35</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span> 499</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span> 5,575</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 71,916</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="realpython">
+            <a class="tweet-link" href="/realpython/status/1996316026603024675#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/realpython"><img class="avatar round" src="/pic/profile_images%2F1230295831560896512%2FC72hyNCj_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/realpython" title="Real Python">Real Python<div class="verified-icon blue">
+                          <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                          <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                        </div></a>
+                      <a class="username" href="/realpython" title="@realpython">@realpython</a>
+                    </div>
+                    <span class="tweet-date"><a href="/realpython/status/1996316026603024675#m" title="Dec 3, 2025 · 8:30 PM UTC">1m</a></span>
+                  </div>
+                </div></div>
+              <div class="tweet-content media-body" dir="auto">Improve Your Programming Skills With Advent of Code <a href="/search?q=%23python">#python</a> <a href="https://hamatti.org/posts/improve-your-programming-skills-with-advent-of-code/">hamatti.org/posts/improve-yo…</a></div>
+              <div class="card large"><a class="card-container" href="https://hamatti.org/posts/improve-your-programming-skills-with-advent-of-code/">
+                  <div class="card-image-container"><div class="card-image"><img src="/pic/card_img%2F1995214793955737600%2FcpxRTf_A%3Fformat%3Djpg%26name%3D800x419" alt="" loading="lazy"></div></div>
+                  <div class="card-content-container"><div class="card-content">
+                      <h2 class="card-title">Improve your programming skills with Advent of Code</h2>
+                      <p class="card-description">Advent of Code, software developers own Christmas calendar opens next Monday and for 12 days offers programmers a lot of fun.</p>
+                      <span class="card-destination">hamatti.org</span>
+                    </div></div>
+                </a></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 23</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="pythonguides">
+            <a class="tweet-link" href="/pythonguides/status/1996316020403851562#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/pythonguides"><img class="avatar round" src="/pic/profile_images%2F1246800027747409920%2F6iyeBzAe_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/pythonguides" title="Python Guides">Python Guides</a>
+                      <a class="username" href="/pythonguides" title="@pythonguides">@pythonguides</a>
+                    </div>
+                    <span class="tweet-date"><a href="/pythonguides/status/1996316020403851562#m" title="Dec 3, 2025 · 8:30 PM UTC">1m</a></span>
+                  </div>
+                </div></div>
+              <div class="tweet-content media-body" dir="auto"><a href="/search?q=%23Python">#Python</a> Scipy Freqz: Analyze Signal Frequency Response <a href="https://pythonguides.com/python-scipy-freqz/">pythonguides.com/python-scip…</a></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 1</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="Advanced_Maths">
+            <a class="tweet-link" href="/Advanced_Maths/status/1996233474521415924#m"></a>
+            <div class="tweet-body">
+              <div>
+                <div class="retweet-header"><span><div class="icon-container"><span class="icon-retweet" title=""></span> pmyria retweeted</div></span></div>
+                <div class="tweet-header">
+                  <a class="tweet-avatar" href="/Advanced_Maths"><img class="avatar round" src="/pic/profile_images%2F1235595627083575296%2Fr5E0leUI_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/Advanced_Maths" title="AMSP - Advanced Mathematics Support Programme">AMSP - Advanced Mathematics Support Programme</a>
+                      <a class="username" href="/Advanced_Maths" title="@Advanced_Maths">@Advanced_Maths</a>
+                    </div>
+                    <span class="tweet-date"><a href="/Advanced_Maths/status/1996233474521415924#m" title="Dec 3, 2025 · 3:02 PM UTC">5h</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="tweet-content media-body" dir="auto">Our Maths into Data Science and AI returns on 12 Jan 2026, perfect for Y12–13 students not studying A level Maths. 
+
+Free, online, hands-on with Python + real data. 
+
+Teachers: register your students early to secure places: <a href="https://buff.ly/vWvNnCw">buff.ly/vWvNnCw</a>
+
+<a href="/search?q=%23MathsinAI">#MathsinAI</a> <a href="/search?q=%23AI">#AI</a> <a href="/search?q=%23MathsEd">#MathsEd</a></div>
+              <div class="attachments"><div class="gallery-row" style=""><div class="attachment image"><a class="still-image" href="/pic/orig/media%2FG7QLwwWWwAA93hL.jpg" target="_blank"><img src="/pic/media%2FG7QLwwWWwAA93hL.jpg%3Fname%3Dsmall%26format%3Dwebp" alt="" loading="lazy"></a></div></div></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 89</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="tom_doerr">
+            <a class="tweet-link" href="/tom_doerr/status/1996082173783199757#m"></a>
+            <div class="tweet-body">
+              <div>
+                <div class="retweet-header"><span><div class="icon-container"><span class="icon-retweet" title=""></span> Rogério retweeted</div></span></div>
+                <div class="tweet-header">
+                  <a class="tweet-avatar" href="/tom_doerr"><img class="avatar round" src="/pic/profile_images%2F1905090420142379008%2FYdq5So7B_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/tom_doerr" title="Tom Dörr">Tom Dörr<div class="verified-icon blue">
+                          <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                          <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                        </div></a>
+                      <a class="username" href="/tom_doerr" title="@tom_doerr">@tom_doerr</a>
+                    </div>
+                    <span class="tweet-date"><a href="/tom_doerr/status/1996082173783199757#m" title="Dec 3, 2025 · 5:00 AM UTC">15h</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="tweet-content media-body" dir="auto">50+ Python applications in 10 lines of code
+
+<a href="https://github.com/qxresearch/qxresearch-event-1/">github.com/qxresearch/qxrese…</a></div>
+              <div class="attachments"><div class="gallery-row" style=""><div class="attachment image"><a class="still-image" href="/pic/orig/media%2FG7OCKNPWcAAAAjJ.png" target="_blank"><img src="/pic/media%2FG7OCKNPWcAAAAjJ.png%3Fname%3Dsmall%26format%3Dwebp" alt="" loading="lazy"></a></div></div></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 1</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span> 9</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span> 77</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 4,935</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="Marvelo80183561">
+            <a class="tweet-link" href="/Marvelo80183561/status/1996315992297775386#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/Marvelo80183561"><img class="avatar round" src="/pic/profile_images%2F1897467888996343808%2F7Jt_Vkya_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/Marvelo80183561" title="Mace">Mace</a>
+                      <a class="username" href="/Marvelo80183561" title="@Marvelo80183561">@Marvelo80183561</a>
+                    </div>
+                    <span class="tweet-date"><a href="/Marvelo80183561/status/1996315992297775386#m" title="Dec 3, 2025 · 8:29 PM UTC">1m</a></span>
+                  </div>
+                </div></div>
+              <div class="replying-to">Replying to <a href="/iyoushetwt">@iyoushetwt</a></div>
+              <div class="tweet-content media-body" dir="auto">Python... So underrated</div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 1</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="thecode_envoy">
+            <a class="tweet-link" href="/thecode_envoy/status/1996315967090249984#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/thecode_envoy"><img class="avatar round" src="/pic/profile_images%2F1994982198341206016%2FjysflCdw_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/thecode_envoy" title="Asad Sagheer">Asad Sagheer</a>
+                      <a class="username" href="/thecode_envoy" title="@thecode_envoy">@thecode_envoy</a>
+                    </div>
+                    <span class="tweet-date"><a href="/thecode_envoy/status/1996315967090249984#m" title="Dec 3, 2025 · 8:29 PM UTC">1m</a></span>
+                  </div>
+                </div></div>
+              <div class="replying-to">Replying to <a href="/thecode_envoy">@thecode_envoy</a> <a href="/GeminiApp">@GeminiApp</a> <a href="/plotlygraphs">@plotlygraphs</a> <a href="/streamlit">@streamlit</a></div>
+              <div class="tweet-content media-body" dir="auto">🔧Architecture &amp; Tech Stack:
+
+- Built with Python, Streamlit, Pandas, Plotly
+-Currently stores data in CSV (DB coming soon)
+-LLM integration for AI-powered insights
+
+Modular code ready to scale</div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 1</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 3</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="buddposting">
+            <a class="tweet-link" href="/buddposting/status/1996315889482817779#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/buddposting"><img class="avatar round" src="/pic/profile_images%2F1953858640210747393%2F_Vh8PItP_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/buddposting" title="buddposting (nsfw dni)">buddposting (nsfw dni)</a>
+                      <a class="username" href="/buddposting" title="@buddposting">@buddposting</a>
+                    </div>
+                    <span class="tweet-date"><a href="/buddposting/status/1996315889482817779#m" title="Dec 3, 2025 · 8:29 PM UTC">1m</a></span>
+                  </div>
+                </div></div>
+              <div class="replying-to">Replying to <a href="/transkayla">@transkayla</a> <a href="/f4micom">@f4micom</a></div>
+              <div class="tweet-content media-body" dir="auto">arent tmds and ptc made off of python though</div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 1</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="BrianDouglasIE">
+            <a class="tweet-link" href="/BrianDouglasIE/status/1996315860420424043#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/BrianDouglasIE"><img class="avatar round" src="/pic/profile_images%2F1981109267248594944%2FAI3Q-Ts6_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/BrianDouglasIE" title="Brian Douglas">Brian Douglas</a>
+                      <a class="username" href="/BrianDouglasIE" title="@BrianDouglasIE">@BrianDouglasIE</a>
+                    </div>
+                    <span class="tweet-date"><a href="/BrianDouglasIE/status/1996315860420424043#m" title="Dec 3, 2025 · 8:29 PM UTC">1m</a></span>
+                  </div>
+                </div></div>
+              <div class="replying-to">Replying to <a href="/anze3db">@anze3db</a></div>
+              <div class="tweet-content media-body" dir="auto">Nice work, mine have been quite hacky. Day 2 part 2 was very slow for me. I used Python, but it's the solution thats the issue.</div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 1</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="WillSloanEsq">
+            <a class="tweet-link" href="/WillSloanEsq/status/1995981873672011824#m"></a>
+            <div class="tweet-body">
+              <div>
+                <div class="retweet-header"><span><div class="icon-container"><span class="icon-retweet" title=""></span> Kingo retweeted</div></span></div>
+                <div class="tweet-header">
+                  <a class="tweet-avatar" href="/WillSloanEsq"><img class="avatar round" src="/pic/profile_images%2F2903910849%2Fca2ea5fa86d6168dfee472b0060dc077_bigger.jpeg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/WillSloanEsq" title="Will Sloan">Will Sloan</a>
+                      <a class="username" href="/WillSloanEsq" title="@WillSloanEsq">@WillSloanEsq</a>
+                    </div>
+                    <span class="tweet-date"><a href="/WillSloanEsq/status/1995981873672011824#m" title="Dec 2, 2025 · 10:22 PM UTC">22h</a></span>
+                  </div>
+                </div>
+              </div>
+              <div class="tweet-content media-body" dir="auto">I remember years ago when Fallon had all the surviving Monty Python members on and the audience just palpably didn’t give a shit</div>
+              <div class="quote quote-big">
+                <a class="quote-link" href="/FallonTonight/status/1995719502424572017#m"></a>
+                <div class="tweet-name-row">
+                  <div class="fullname-and-username">
+                    <img class="avatar round mini" src="/pic/profile_images%2F1805458993076195328%2FietzrnMo_mini.jpg" alt="" loading="lazy">
+                    <a class="fullname" href="/FallonTonight" title="The Tonight Show">The Tonight Show<div class="verified-icon business">
+                        <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified business account"></span></div>
+                        <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified business account"></span></div>
+                      </div></a>
+                    <a class="username" href="/FallonTonight" title="@FallonTonight">@FallonTonight</a>
+                  </div>
+                  <span class="tweet-date"><a href="/FallonTonight/status/1995719502424572017#m" title="Dec 2, 2025 · 4:59 AM UTC">Dec 2</a></span>
+                </div>
+                <div class="quote-text" dir="auto">What’s Behind Me w/ <a href="/sydney_sweeney" title="Sydney Sweeney">@sydney_sweeney</a>: 3 Labubus doing 6 7 at a McDonald’s Drive-Thru 🤣 <a href="/search?q=%23FallonTonight">#FallonTonight</a></div>
+                <div class="quote-media-container"><div class="attachments card"><div class="gallery-video"><div class="attachment video-container">
+                        <img src="/pic/media%2FG7IxHKqbgAAgSFu.jpg%3Fname%3Dsmall%26format%3Dwebp" loading="lazy">
+                        <div class="video-overlay"><form method="post" action="/enablehls">
+                            <input name="referer" value="/search?q=python&amp;f=tweets" style="display: none; ">
+                            <button type="submit">Enable hls playback</button>
+                          </form></div>
+                      </div></div></div></div>
+              </div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 19</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span> 328</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span> 11,686</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 299,869</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="oduche_elo">
+            <a class="tweet-link" href="/oduche_elo/status/1996315802820386939#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/oduche_elo"><img class="avatar round" src="/pic/profile_images%2F1994097200968667137%2FjPlWqcZi_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/oduche_elo" title="Hellochukwu">Hellochukwu</a>
+                      <a class="username" href="/oduche_elo" title="@oduche_elo">@oduche_elo</a>
+                    </div>
+                    <span class="tweet-date"><a href="/oduche_elo/status/1996315802820386939#m" title="Dec 3, 2025 · 8:29 PM UTC">2m</a></span>
+                  </div>
+                </div></div>
+              <div class="replying-to">Replying to <a href="/Talk2warith">@Talk2warith</a> <a href="/instablog9ja">@instablog9ja</a></div>
+              <div class="tweet-content media-body" dir="auto">Lol. That's not a python at all.</div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 4</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="rasangarocks">
+            <a class="tweet-link" href="/rasangarocks/status/1996315677188309040#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/rasangarocks"><img class="avatar round" src="/pic/profile_images%2F771872242300956672%2Fj1H-OInO_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/rasangarocks" title="Domesticated Brain">Domesticated Brain<div class="verified-icon blue">
+                          <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                          <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                        </div></a>
+                      <a class="username" href="/rasangarocks" title="@rasangarocks">@rasangarocks</a>
+                    </div>
+                    <span class="tweet-date"><a href="/rasangarocks/status/1996315677188309040#m" title="Dec 3, 2025 · 8:28 PM UTC">2m</a></span>
+                  </div>
+                </div></div>
+              <div class="tweet-content media-body" dir="auto">Automate the Boring Stuff with Python, 3rd Edition
+
+Link - <a href="https://amzn.to/4otuWa3">amzn.to/4otuWa3</a>
+
+<a href="/search?q=%23Python">#Python</a> <a href="/search?q=%23100DaysOfCode">#100DaysOfCode</a> <a href="/search?q=%23code">#code</a> <a href="/search?q=%23Coding">#Coding</a> <a href="/search?q=%23DataAnalytics">#DataAnalytics</a> <a href="/search?q=%23DataScientist">#DataScientist</a> <a href="/search?q=%23ML">#ML</a> <a href="/search?q=%23AI">#AI</a> <a href="/search?q=%23SoftwareEngineering">#SoftwareEngineering</a> <a href="/search?q=%23programming">#programming</a></div>
+              <div class="card large"><a class="card-container" href="https://amzn.to/4otuWa3">
+                  <div class="card-image-container"><div class="card-image"><img src="/pic/card_img%2F1996315684922605568%2FkgaJmh5H%3Fformat%3Djpg%26name%3D800x419" alt="" loading="lazy"></div></div>
+                  <div class="card-content-container"><div class="card-content">
+                      <h2 class="card-title">Automate the Boring Stuff with Python, 3rd Edition</h2>
+                      <p class="card-description">If you’ve ever spent hours renaming files or updating hundreds of spreadsheet cells, you know how tedious tasks like these can be. But what if you could have your computer do this work for you? In...</p>
+                      <span class="card-destination">amazon.com</span>
+                    </div></div>
+                </a></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 7</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="Emmanue69922657">
+            <a class="tweet-link" href="/Emmanue69922657/status/1996315629570433334#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/Emmanue69922657"><img class="avatar round" src="/pic/profile_images%2F1956302097852284934%2FTCKPwaIt_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/Emmanue69922657" title="Voice of Kofcity 🇬🇭">Voice of Kofcity 🇬🇭<div class="verified-icon blue">
+                          <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                          <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                        </div></a>
+                      <a class="username" href="/Emmanue69922657" title="@Emmanue69922657">@Emmanue69922657</a>
+                    </div>
+                    <span class="tweet-date"><a href="/Emmanue69922657/status/1996315629570433334#m" title="Dec 3, 2025 · 8:28 PM UTC">2m</a></span>
+                  </div>
+                </div></div>
+              <div class="replying-to">Replying to <a href="/Talk2warith">@Talk2warith</a> <a href="/instablog9ja">@instablog9ja</a></div>
+              <div class="tweet-content media-body" dir="auto">This ain’t a python</div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span> 1</div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 14</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item " data-username="BruceD16659">
+            <a class="tweet-link" href="/BruceD16659/status/1996315622343319759#m"></a>
+            <div class="tweet-body">
+              <div><div class="tweet-header">
+                  <a class="tweet-avatar" href="/BruceD16659"><img class="avatar round" src="/pic/profile_images%2F1800534364612186112%2F_mg9xAdV_bigger.jpg" alt="" loading="lazy"></a>
+                  <div class="tweet-name-row">
+                    <div class="fullname-and-username">
+                      <a class="fullname" href="/BruceD16659" title="Bruce Danton">Bruce Danton<div class="verified-icon blue">
+                          <div class="icon-container"><span class="icon-circle verified-icon-circle" title="Verified blue account"></span></div>
+                          <div class="icon-container"><span class="icon-ok verified-icon-check" title="Verified blue account"></span></div>
+                        </div></a>
+                      <a class="username" href="/BruceD16659" title="@BruceD16659">@BruceD16659</a>
+                    </div>
+                    <span class="tweet-date"><a href="/BruceD16659/status/1996315622343319759#m" title="Dec 3, 2025 · 8:28 PM UTC">2m</a></span>
+                  </div>
+                </div></div>
+              <div class="tweet-content media-body" dir="auto">Monty Python: Emigration from Surbiton to Hounslow <a href="https://piped.video/vgHsCyWkB5g?si=0kdrq9VsqRvpZN8y">piped.video/vgHsCyWkB5g?si=0kdr…</a> via <a href="/YouTube" title="YouTube">@YouTube</a></div>
+              <div class="card"><a class="card-container" href="https://piped.video/watch?v=vgHsCyWkB5g">
+                  <div class="card-image-container"><div class="card-image">
+                      <img src="/pic/card_img%2F1996315623798829056%2FrEmrqIAR%3Fformat%3Djpg%26name%3D1200x627" alt="" loading="lazy">
+                      <div class="card-overlay"><div class="overlay-circle"><span class="overlay-triangle"></span></div></div>
+                    </div></div>
+                  <div class="card-content-container"><div class="card-content">
+                      <h2 class="card-title">Monty Python: Emigration from Surbiton to Hounslow</h2>
+                      <p class="card-description">Mr. &amp; Mrs. Brian Norris' Ford Popular, inspired by the expeditions of Thor Heyerdahl, explores the mysteries of suburban London. From Monty Python's Flying C...</p>
+                      <span class="card-destination">youtube.com</span>
+                    </div></div>
+                </a></div>
+              <div class="tweet-stats">
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-comment" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-retweet" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-heart" title=""></span></div></span>
+                <span class="tweet-stat"><div class="icon-container"><span class="icon-views" title=""></span> 17</div></span>
+              </div>
+            </div>
+          </div>
+          <div class="show-more"><a href="?f=tweets&amp;q=python&amp;cursor=DAADDAABCgABG7RXHy6b0MEKAAIbtFZ7SVYgzwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUbtFcgj8AnEAoABhu0VyCPv9jwAAA">Load more</a></div>
+          <div class="top-ref"><div class="icon-container"><a class="icon-down" title="" href="#"></a></div></div>
+        </div>
+      </div></div>
+  
+</body></html>

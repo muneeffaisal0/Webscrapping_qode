@@ -1,0 +1,13 @@
+# Configuration for the scraper and pipeline
+browser: chrome
+webdriver_path: "C:\\Users\\pc\\Downloads\\chromedriver-win64.zip\\chromedriver-win64\\chromedriver.exe"
+headless: true
+hashtags:
+  - "#nifty50"
+  - "#sensex"
+  - "#intraday"
+  - "#banknifty"
+target_tweets: 2000
+max_scrolls: 2000
+output_dir: data
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36"

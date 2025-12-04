@@ -1,0 +1,13 @@
+selenium
+beautifulsoup4
+pandas
+scikit-learn
+tqdm
+python-dateutil
+ruamel.yaml
+requests
+regex
+sentence-transformers==2.2.2
+fsspec
+pyarrow
+fastparquet
